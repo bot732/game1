@@ -1,0 +1,24 @@
+{
+  "name": "xiyuantiao-kedou",
+  "productName": "小狐狸钓蝌蚪",
+  "version": "1.0.0",
+  "description": "小狐狸钓蝌蚪 - 冬日冰湖 3D 钓鱼图鉴小游戏",
+  "main": "main.js",
+  "author": "点菜",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --mac --dir"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.diancai.fishing",
+    "productName": "小狐狸钓蝌蚪",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "index.html", "assets/**/*"],
+    "mac": { "target": "dir", "category": "public.app-category.games" }
+  }
+}
